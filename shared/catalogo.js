@@ -83,7 +83,7 @@ function tileHTML(m) {
   const sw = colors.filter(swatchFor).slice(0, 8);
   const more = colors.length - sw.length;
   let meta;
-  if (n === 1) meta = `<span>Ref. <strong>${esc(lead.c)}</strong></span><span>EAN ${esc(lead.e)}</span>${m.col && swatchFor(m.col) ? `<span class="swatches">${swHTML(m.col)}</span>` : ''}`;
+  if (n === 1) meta = `<span>Ref. <strong>${esc(lead.c)}</strong></span>${/^\d+$/.test(lead.e) ? `<span>EAN ${esc(lead.e)}</span>` : ''}${m.col && swatchFor(m.col) ? `<span class="swatches">${swHTML(m.col)}</span>` : ''}`;
   else {
     meta = `<span class="tile-var">${n} variantes</span>`;
     if (sw.length) meta += `<span class="swatches">${sw.map(swHTML).join('')}${more > 0 ? `<span class="sw-more">+${more}</span>` : ''}</span>`;
@@ -487,7 +487,7 @@ function renderFicha() {
 
   $('#fichaFacts').innerHTML = `
     <div class="fact"><span>Referencia</span><strong>${esc(p.c)}</strong></div>
-    <div class="fact"><span>Código EAN</span><strong>${esc(p.e)}</strong></div>
+    ${/^\d+$/.test(p.e) ? `<div class="fact"><span>Código EAN</span><strong>${esc(p.e)}</strong></div>` : ''}
     ${p.p ? `<div class="fact"><span>Unidades por paquete</span><strong>${p.p}</strong></div>` : ''}
     ${p.s ? `<div class="fact"><span>Surtido</span><strong>${esc(surtidoCorto(p.s))}</strong></div>` : ''}
     ${p.i ? `<div class="fact"><span>Contenido</span><strong>${esc(p.i)}</strong></div>` : ''}

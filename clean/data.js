@@ -1,7 +1,7 @@
-/* Criscolor Clean · datos del catálogo interactivo (generado). 18 referencias. Fotos: /clean/productos/{ficha-hd|mini}/<EAN>.webp */
-const TOTAL_REFS = 18;
+/* Criscolor Clean · datos del catálogo interactivo (generado). 24 referencias. Fotos: /clean/productos/{ficha-hd|mini}/<EAN>.webp */
+const TOTAL_REFS = 24;
 const STAR_CODES = [];
-const FAMILIES = [{"id": "limpiadores", "name": "Limpiadores", "desc": "Antical, quitagrasas, limpiador de freidoras de aire, limpiacristales y vinagre de limpieza.", "count": 6}, {"id": "haraganes", "name": "Haraganes de suelo", "desc": "Haraganes de plástico y metálicos Pro de 45 a 65 cm para limpiar y achicar agua en suelos.", "count": 5}, {"id": "cristales", "name": "Limpiacristales", "desc": "Limpiacristales de 30 a 40 cm, gama Pro de acero y limpiacristales con enjabonador y mango.", "count": 7}];
+const FAMILIES = [{"id": "limpiadores", "name": "Limpiadores y desatascadores", "desc": "Antical, quitagrasas, limpiacristales, vinagre y alcohol de limpieza, sosa cáustica, desatascadores y quitacementos.", "count": 12}, {"id": "haraganes", "name": "Haraganes", "desc": "Haraganes de suelo de plástico y metálicos Pro de 45 a 65 cm.", "count": 5}, {"id": "cristales", "name": "Limpiacristales", "desc": "Limpiacristales de 30 a 40 cm, gama Pro y limpiacristales con enjabonador y mango.", "count": 7}];
 const CATALOG = [
 {"c": "43248", "n": "Antical 750 ml con pistola", "e": "8435621432480", "f": "limpiadores"},
 {"c": "43502", "n": "Quitagrasas 750 ml con pistola", "e": "8435621435023", "f": "limpiadores"},
@@ -9,6 +9,12 @@ const CATALOG = [
 {"c": "43504", "n": "Limpiacristales 750 ml con pistola", "e": "8435621435047", "f": "limpiadores"},
 {"c": "43526", "n": "Vinagre de limpieza 750 ml con pistola", "e": "8435621435269", "f": "limpiadores"},
 {"c": "43245", "n": "Vinagre de limpieza 1 litro", "e": "8435621432459", "f": "limpiadores"},
+{"c": "42901", "n": "Alcohol de limpieza 750 ml", "e": "8435621429015", "f": "limpiadores"},
+{"c": "08150", "n": "Sosa cáustica 750 g", "e": "8436539081500", "f": "limpiadores"},
+{"c": "08155", "n": "Desatascador concentrado 375 g", "e": "8436539081555", "f": "limpiadores"},
+{"c": "41148", "n": "Desatascador líquido 1 litro", "e": "8435621411485", "f": "limpiadores"},
+{"c": "42007", "n": "Pastillas desinfectantes multiusos 160 g", "e": "8435621420074", "f": "limpiadores"},
+{"c": "08148", "n": "Quita cementos 750 ml", "e": "8436539081487", "f": "limpiadores"},
 {"c": "42570", "n": "Haragán suelo plástico 45 cm", "e": "8435621425703", "f": "haraganes"},
 {"c": "42571", "n": "Haragán suelo plástico 55 cm", "e": "8435621425710", "f": "haraganes"},
 {"c": "42627", "n": "Haragán suelo metálico Pro 45 cm", "e": "8435621426274", "f": "haraganes"},
@@ -29,6 +35,12 @@ const MODELS = [
 {"id": "r43504", "t": "Limpiacristales 750 ml con pistola", "f": "limpiadores", "d": [], "v": [{"c": "43504", "a": {}}], "s": 0, "k": "43504"},
 {"id": "r43526", "t": "Vinagre de limpieza 750 ml con pistola", "f": "limpiadores", "d": [], "v": [{"c": "43526", "a": {}}], "s": 0, "k": "43526"},
 {"id": "r43245", "t": "Vinagre de limpieza 1 litro", "f": "limpiadores", "d": [], "v": [{"c": "43245", "a": {}}], "s": 0, "k": "43245"},
+{"id": "r42901", "t": "Alcohol de limpieza 750 ml", "f": "limpiadores", "d": [], "v": [{"c": "42901", "a": {}}], "s": 0, "k": "42901"},
+{"id": "r08150", "t": "Sosa cáustica 750 g", "f": "limpiadores", "d": [], "v": [{"c": "08150", "a": {}}], "s": 0, "k": "08150"},
+{"id": "r08155", "t": "Desatascador concentrado 375 g", "f": "limpiadores", "d": [], "v": [{"c": "08155", "a": {}}], "s": 0, "k": "08155"},
+{"id": "r41148", "t": "Desatascador líquido 1 litro", "f": "limpiadores", "d": [], "v": [{"c": "41148", "a": {}}], "s": 0, "k": "41148"},
+{"id": "r42007", "t": "Pastillas desinfectantes multiusos 160 g", "f": "limpiadores", "d": [], "v": [{"c": "42007", "a": {}}], "s": 0, "k": "42007"},
+{"id": "r08148", "t": "Quita cementos 750 ml", "f": "limpiadores", "d": [], "v": [{"c": "08148", "a": {}}], "s": 0, "k": "08148"},
 {"id": "r42570", "t": "Haragán suelo plástico 45 cm", "f": "haraganes", "d": [], "v": [{"c": "42570", "a": {}}], "s": 0, "k": "42570"},
 {"id": "r42571", "t": "Haragán suelo plástico 55 cm", "f": "haraganes", "d": [], "v": [{"c": "42571", "a": {}}], "s": 0, "k": "42571"},
 {"id": "r42627", "t": "Haragán suelo metálico Pro 45 cm", "f": "haraganes", "d": [], "v": [{"c": "42627", "a": {}}], "s": 0, "k": "42627"},
