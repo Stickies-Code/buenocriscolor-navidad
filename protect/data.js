@@ -1,7 +1,7 @@
-/* Criscolor Protect · datos del catálogo interactivo (generado). 117 referencias. Fotos: /protect/productos/{ficha-hd|mini}/<EAN>.webp */
-const TOTAL_REFS = 117;
+/* Criscolor Protect · datos del catálogo interactivo (generado). 115 referencias. Fotos: /protect/productos/{ficha-hd|mini}/<EAN>.webp */
+const TOTAL_REFS = 115;
 const STAR_CODES = [];
-const FAMILIES = [{"id": "mosquitos", "name": "Mosquitos", "desc": "Enchufes, repelentes, pulseras y espirales de citronela para dormir y disfrutar del verano sin picaduras.", "count": 20}, {"id": "roedores", "name": "Roedores", "desc": "Ahuyentadores solares para roedores y topos y trampas metálicas RoeTÓN para ratas.", "count": 5}, {"id": "voladores", "name": "Moscas e insectos voladores", "desc": "Lámparas, raquetas, tiras adhesivas, trampas y matamoscas para moscas, avispas e insectos voladores.", "count": 28}, {"id": "rastreros", "name": "Rastreros y polillas", "desc": "Geles, polvos y trampas para hormigas y cucarachas, y trampas para polillas en armarios y despensas.", "count": 13}, {"id": "aves", "name": "Ahuyentadores de aves", "desc": "Búhos y cuervos ahuyentadores, varillas y cintas reflectantes, desviadores y pinchos antipalomas.", "count": 22}, {"id": "mosquiteras", "name": "Mosquiteras", "desc": "Mosquiteras para ventana y puerta en blanco y negro, extensibles de aluminio y para carro de bebé.", "count": 29}];
+const FAMILIES = [{"id": "mosquitos", "name": "Mosquitos", "desc": "Enchufes, repelentes, pulseras y espirales de citronela para dormir y disfrutar del verano sin picaduras.", "count": 20}, {"id": "roedores", "name": "Roedores", "desc": "Ahuyentadores solares para roedores y topos, de 25 y 39 cm y modelo Premium.", "count": 3}, {"id": "voladores", "name": "Moscas e insectos voladores", "desc": "Lámparas, raquetas, tiras adhesivas, trampas y matamoscas para moscas, avispas e insectos voladores.", "count": 28}, {"id": "rastreros", "name": "Rastreros y polillas", "desc": "Geles, polvos y trampas para hormigas y cucarachas, y trampas para polillas en armarios y despensas.", "count": 13}, {"id": "aves", "name": "Ahuyentadores de aves", "desc": "Búhos y cuervos ahuyentadores, varillas y cintas reflectantes, desviadores y pinchos antipalomas.", "count": 22}, {"id": "mosquiteras", "name": "Mosquiteras", "desc": "Mosquiteras para ventana y puerta en blanco y negro, extensibles de aluminio y para carro de bebé.", "count": 29}];
 const CATALOG = [
 {"c": "45327", "n": "Enchufe antimosquitos 11,5 x 6,5 x 6,5 cm", "e": "8435621453270", "f": "mosquitos"},
 {"c": "45328", "n": "Enchufe antimosquitos ultrasónico con luz UV 14,5 x 8 x 6 cm", "e": "8435621453287", "f": "mosquitos"},
@@ -26,8 +26,6 @@ const CATALOG = [
 {"c": "44398", "n": "Ahuyentador solar roedores y topos 25 cm", "e": "8435621443981", "f": "roedores"},
 {"c": "44399", "n": "Ahuyentador solar roedores y topos 39 cm", "e": "8435621443998", "f": "roedores"},
 {"c": "44400", "n": "Ahuyentador solar roedores Premium", "e": "8435621444001", "f": "roedores"},
-{"c": "45228", "n": "RoeTÓN trampa metálica rata 12 x 6,5 cm", "e": "8435621452280", "f": "roedores"},
-{"c": "45229", "n": "RoeTÓN trampa metálica rata 15 x 8,5 cm", "e": "8435621452297", "f": "roedores"},
 {"c": "43857", "n": "Trampa avispas pequeña", "e": "8435621438574", "f": "voladores"},
 {"c": "43858", "n": "Trampa avispas grande", "e": "8435621438581", "f": "voladores"},
 {"c": "45237", "n": "Trampa con luz para insectos con placa solar 9 x 9 x 11,5 cm", "e": "8435621452372", "f": "voladores"},
@@ -145,8 +143,6 @@ const MODELS = [
 {"id": "r44398", "t": "Ahuyentador solar roedores y topos 25 cm", "f": "roedores", "d": [], "v": [{"c": "44398", "a": {}}], "s": 0, "k": "44398"},
 {"id": "r44399", "t": "Ahuyentador solar roedores y topos 39 cm", "f": "roedores", "d": [], "v": [{"c": "44399", "a": {}}], "s": 0, "k": "44399"},
 {"id": "r44400", "t": "Ahuyentador solar roedores Premium", "f": "roedores", "d": [], "v": [{"c": "44400", "a": {}}], "s": 0, "k": "44400"},
-{"id": "r45228", "t": "RoeTÓN trampa metálica rata 12 x 6,5 cm", "f": "roedores", "d": [], "v": [{"c": "45228", "a": {}}], "s": 0, "k": "45228"},
-{"id": "r45229", "t": "RoeTÓN trampa metálica rata 15 x 8,5 cm", "f": "roedores", "d": [], "v": [{"c": "45229", "a": {}}], "s": 0, "k": "45229"},
 {"id": "r43857", "t": "Trampa avispas pequeña", "f": "voladores", "d": [], "v": [{"c": "43857", "a": {}}], "s": 0, "k": "43857"},
 {"id": "r43858", "t": "Trampa avispas grande", "f": "voladores", "d": [], "v": [{"c": "43858", "a": {}}], "s": 0, "k": "43858"},
 {"id": "r45237", "t": "Trampa con luz para insectos con placa solar 9 x 9 x 11,5 cm", "f": "voladores", "d": [], "v": [{"c": "45237", "a": {}}], "s": 0, "k": "45237"},
